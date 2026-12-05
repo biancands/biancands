@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Bphy 🌸
+# Hi, I'm Bphy ⚛️
 
 ### Computer Engineering • Machine Learning • Computer Vision • Data Science
 
@@ -10,7 +10,7 @@
 
 ---
 
-## 🌸 About me
+## ⚛️ About me
 
 I'm a **Computer Engineering undergraduate** with professional experience in **Data Science** and interests spanning **Machine Learning, Computer Vision, Artificial Intelligence, Quantum Computing and Computational Mathematics**.
 
@@ -27,7 +27,7 @@ I enjoy projects that combine software, mathematics and visual information — e
 
 ---
 
-## 🎀 Areas of interest
+## 🔭 Areas of interest
 
 <p align="center">
   <img src="https://img.shields.io/badge/Machine%20Learning-FF7AC6?style=for-the-badge&logo=scikitlearn&logoColor=white" />
@@ -66,7 +66,7 @@ alt="GitHub streak" />
 
 ---
 
-## 🌷 Contribution activity
+## 🤖 Contribution activity
 
 <div align="center">
 
